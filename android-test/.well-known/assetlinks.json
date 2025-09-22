@@ -1,0 +1,16 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.loginradius.demo",
+      "sha256_cert_fingerprints": [
+        "5C:DF:81:59:93:35:18:0A:3D:AE:CF:8F:94:FD:48:1C:A6:D4:CF:3E:08:8F:90:D8:C2:D4:8A:77:1B:17:30:E9"
+      ]
+    }
+  }
+]
